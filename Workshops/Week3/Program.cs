@@ -7,9 +7,15 @@ op.Divide(10, 5);
 op.OddEvenFinder(7);
 op.OddEvenFinder(8);
 
+
+
+
 Console.WriteLine("Task 2: Null Operations");
 NullOperations nullOp = new NullOperations();
 nullOp.PerformNullChecks();
+
+
+
 
 Console.WriteLine("Task 3: Age Category");
 Console.Write("Enter your age: ");
